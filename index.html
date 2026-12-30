@@ -348,7 +348,7 @@
 
 </div>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props="{&quot;mostrarFotos&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Menú&quot;},&quot;whatsapp&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;593998475412&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Pedidos&quot;},&quot;tarjetaUrl&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;tarjeta.html&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Pedidos&quot;}}">
+<script type="text/x-dc" data-dc-script data-props="{&quot;mostrarFotos&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Menú&quot;},&quot;whatsapp&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;593964189060&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Pedidos&quot;},&quot;tarjetaUrl&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;tarjeta.html&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Pedidos&quot;}}">
 class Component extends DCLogic {
   state = { carrito: {}, pedidoAbierto: false, tarjetaAbierta: false, nombre: '', modo: 'Para llevar', nota: '', conTarjeta: false, tieneTarjeta: false, tjCodigo: '', tj4: '', tjErr: '', tjBusy: false };
 
@@ -544,7 +544,7 @@ class Component extends DCLogic {
   renderVals() {
     const s = this.state;
     const fotos = this.props.mostrarFotos ?? true;
-    const wa = String(this.props.whatsapp || '593998475412').replace(/\D/g, '');
+    const wa = String(this.props.whatsapp || '593964189060').replace(/\D/g, '');
     const tarjetaUrl = /github\.io/i.test(location.host) ? 'tarjeta.html' : (this.props.tarjetaUrl || 'tarjeta.html');
     const $ = (v) => '$' + Number(v).toFixed(2);
     const { cats, idx } = this.menu();
